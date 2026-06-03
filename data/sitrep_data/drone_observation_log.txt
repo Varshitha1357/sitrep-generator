@@ -1,0 +1,61 @@
+DRONE OBSERVATION LOG
+=====================
+UAV Callsign: HAWK-3
+Operator: Lt. Pradeep Nair
+Mission Type: Persistent Surveillance
+Date: 2026-06-01
+Sortie Start: 0245 hrs
+Sortie End: 0420 hrs
+Area of Operation: Sector 7-NORTH, 3km radius around FOB Kestrel
+Sensor Payload: EO/IR dual-band camera
+
+--- OBSERVATION RECORDS ---
+
+OBS-001
+Time: 0258 hrs
+Grid Reference: 34.1122N, 74.8843E
+Description: 2 individuals on foot, moving SW along treeline. IR signature consistent with human. Carrying unidentified objects — possibly backpacks or equipment cases.
+Confidence: HIGH
+Action Taken: Logged. Continued observation.
+
+OBS-002
+Time: 0314 hrs
+Grid Reference: 34.1098N, 74.8801E
+Description: Vehicle (type: unknown — possibly light truck or SUV) parked off road near dry riverbed. Engine heat visible on IR. No occupants visible outside vehicle.
+Confidence: MEDIUM
+Action Taken: Logged. Attempted zoom — camera gimbal malfunction, lost track for approx. 4 minutes.
+Note: Vehicle not present in 0245 pre-sortie area scan. Appeared between 0245–0314.
+
+OBS-003
+Time: 0318 hrs
+Grid Reference: [MISSING — GPS dropout during gimbal reset]
+Description: Resumed observation. Vehicle still present. Now 1 individual visible outside, appears to be checking something on ground or low structure.
+Confidence: LOW (GPS unreliable during this window)
+Action Taken: Logged.
+
+OBS-004
+Time: 0327 hrs
+Grid Reference: 34.1089N, 74.8792E
+Description: Observed what appeared to be a small UAV launch from vicinity of vehicle. Object rose to approx. 80-100ft AGL and moved NE rapidly. Lost visual within 45 seconds due to low IR contrast against sky.
+Confidence: MEDIUM
+Note: Launch time CONFLICTS with radio intercept suggesting "launch at first light." This launch occurred at 0327 hrs, well before first light (est. 0510 hrs). Either a second UAV or intercept referred to different asset.
+
+OBS-005
+Time: 0339 hrs
+Grid Reference: 34.1150N, 74.8910E
+Description: 4 individuals moving in loose formation NE of previous vehicle sighting. Different from OBS-001 pair — these are moving faster, more purposeful. One appears to be carrying a long object (weapon or equipment tube, indeterminate).
+Confidence: HIGH
+Action Taken: Logged. Attempted to relay to ground patrol — no response on designated channel.
+
+OBS-006
+Time: 0358 hrs
+Grid Reference: 34.1201N, 74.8955E
+Description: All individuals lost from view — entered dense vegetation. Vehicle no longer at OBS-002 location. Unknown if departed or repositioned.
+Confidence: N/A
+Action Taken: Expanded search pattern. No reacquisition before sortie end.
+
+--- SUMMARY ---
+Total individuals observed: minimum 6 (2 from OBS-001 + 4 from OBS-005). Possible overlap — cannot confirm these are separate groups.
+Vehicles: 1 confirmed, current location unknown.
+UAV activity: 1 possible hostile UAV launch observed (OBS-004).
+Ground patrol contact: FAILED — channel unresponsive at 0339 hrs.

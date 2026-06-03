@@ -1,0 +1,43 @@
+RADIO INTERCEPT LOG
+===================
+Intercept Station: BRAVO-7
+Operator ID: RO-441
+Date: 2026-06-01
+Time Window: 0312 hrs – 0347 hrs
+Frequency Band: UHF / 403.225 MHz
+Classification: RESTRICTED
+
+--- INTERCEPT 1 ---
+Time: 0312 hrs
+Signal Quality: POOR (interference detected)
+Transcript (partial):
+"...moving through sector... [GARBLED] ...at least 6, maybe more... [STATIC] ...checkpoint DELTA is not responding... request... [GARBLED] ...ETA unknown..."
+Language: Urdu (translated)
+Notes: Transmission cut abruptly. Could not re-establish. Direction of origin: approx. 4.2 km NNW of FOB Kestrel.
+
+--- INTERCEPT 2 ---
+Time: 0319 hrs
+Signal Quality: MODERATE
+Transcript:
+"Confirm package is moving. Route via dry riverbed. Avoid main road. [PAUSE] How many with you? [STATIC] ...three vehicles, one is [GARBLED] ...do not use radio after 0330."
+Language: Urdu (translated)
+Notes: Mention of "package" — nature unknown. "Three vehicles" conflicts with earlier estimate of 6+ individuals on foot. Dry riverbed reference — matches terrain NW of sector.
+
+--- INTERCEPT 3 ---
+Time: 0331 hrs
+Signal Quality: GOOD
+Transcript:
+"The drone is ready. Launch at first light. Target coordinates already loaded. Do not deviate. If contact is made before launch, abort and scatter."
+Language: Urdu (translated)
+Notes: CRITICAL — first mention of drone. "First light" approx. 0510 hrs local. Target coordinates NOT specified in transmission. "Abort and scatter" suggests awareness of surveillance.
+
+--- INTERCEPT 4 ---
+Time: 0347 hrs
+Signal Quality: POOR
+Transcript (partial):
+"...we are already inside... [GARBLED] ...nobody saw us... [STATIC] ...waiting for signal..."
+Language: Mixed Urdu/Hindi (translated)
+Notes: "Already inside" — inside what? Could refer to restricted zone, building, or vehicle. Unconfirmed. Transmission origin: direction shifted — now approx. 2.1 km NE of FOB Kestrel. Possible movement or second cell.
+
+--- END OF LOG ---
+Analyst Note: Intercepts suggest coordinated multi-element movement with at least one UAV asset. Timeline and exact composition unclear. Conflicting position data may indicate multiple groups or operator error. Recommend cross-reference with ground and aerial observation.

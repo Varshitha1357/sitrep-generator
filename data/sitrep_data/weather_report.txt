@@ -1,0 +1,41 @@
+METEOROLOGICAL REPORT
+=====================
+Station: IMD Forward Weather Post BRAVO
+Coverage Area: Sector 7-NORTH and adjacent zones
+Date: 2026-06-01
+Report Period: 0000 hrs – 0600 hrs
+Issued By: JWO Meena Pillai, Met Division
+
+--- CONDITIONS SUMMARY ---
+
+Temperature: 11°C (0000 hrs) → 9°C (0400 hrs) [dropping]
+Humidity: 94%
+Wind: 4-6 knph, direction NNW → shifting to NE after 0330 hrs
+Visibility: SEVERELY REDUCED
+  - 0000–0200 hrs: ~200m (dense ground fog)
+  - 0200–0400 hrs: 30–50m (fog thickened, worst of night)
+  - 0400–0500 hrs: ~80m (slight improvement)
+  - 0500 hrs onwards: improving, est. 300–500m by first light
+Cloud Cover: Overcast, 8/8 oktas. No moonlight reaching ground.
+Precipitation: Nil
+Thermal Inversion: YES — present from approx. 0230 hrs. Surface layer cold and stable. This significantly affects:
+  - Acoustic propagation: sounds may carry further than expected OR be muffled unpredictably depending on direction
+  - IR sensor performance: reduced contrast between human/vehicle heat signatures and cold ground at temperatures below 10°C
+  - UAV operations: small UAVs may experience GPS drift in high-humidity inversion layers
+
+--- OPERATIONAL NOTES ---
+
+1. EO camera performance (optical): SEVERELY DEGRADED throughout 0200–0400 window. Any visual observation during this period should be treated with reduced confidence.
+
+2. IR camera performance: MODERATELY DEGRADED. Cold ground + cold air = lower delta-T for warm targets. Human detection range reduced from typical 800m to est. 300–400m. Vehicle detection range reduced from 1200m to est. 600m.
+
+3. Acoustic detection: UNRELIABLE. Thermal inversion creates acoustic shadow zones. A vehicle engine 500m away may be inaudible while sounds from 2km may carry clearly. Single gunshots may be heard from unexpected distances or not at all.
+
+4. UAV operations (friendly): NOT RECOMMENDED during 0200–0430 window due to visibility, GPS reliability, and IR degradation. Any UAV data collected during this period should be flagged for reduced reliability.
+
+5. Radio communications: Possible intermittent degradation due to atmospheric ducting caused by thermal inversion. This can cause both unexpected long-range propagation and dead zones at short range. Radio outages in sector during this period may be weather-related, not equipment failure or jamming.
+
+--- FORECAST ---
+Fog clearing expected 0530–0600 hrs. Full visibility by 0700 hrs. Conditions improving significantly after first light.
+
+--- END OF REPORT ---
